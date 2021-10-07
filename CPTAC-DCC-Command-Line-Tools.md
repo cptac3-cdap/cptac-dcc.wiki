@@ -1,4 +1,4 @@
-The CPTAC-DCC Command-Line Tools repository supports command-line-based access to the CPTAC public portal and private data repository servers. These tools interact with the portal websites for navigation and browsing of files and execute the necessary Aspera commands to download (and upload) files and folders. 
+The CPTAC DCC Command-Line Tools repository supports command-line-based access to the CPTAC public portal and private data repository servers. These tools interact with the portal websites for navigation and browsing of files and execute the necessary Aspera commands to download (and upload) files and folders. 
 
 The repository provides four tools:
 * cptacpublic - Browse and download from the CPTAC public portal.
