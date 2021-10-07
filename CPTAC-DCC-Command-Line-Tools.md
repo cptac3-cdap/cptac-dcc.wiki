@@ -8,13 +8,25 @@ The repository provides four tools:
 
 ## Installation
 
-Download the latest [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The CPTAC-DCC-Tools release contains all four tools, while the CPTAC-Public-Tools release contains just the cptacpublic and cksum tools. 
+Download the latest [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The CPTAC-DCC-Tools release contains all four tools, while the CPTAC-Public-Tools release contains just the cptacpublic and cksum tools. The tools are completely self-contained. 
 
-Alternatively, execute the following command to get the latest version and automatically extract.
+Alternatively, execute the one of the following commands to get the latest version and automatically extract.
 
-Linux: 
-`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacpublic.linux-x86_64.tgz | tar xzf -`
+`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacpublic.linux-x86_64.tgz | tar xzf -` (Linux, CPTAC-Public-Tools)
 
-Python 2/3 (Linux, MacOS):
-`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacpublic.linux-x86_64.tgz | tar xzf -`
+`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacpublic.linux-x86_64.tgz | tar xzf -` (Python 2/3 for Linux/MacOS, CPTAC-Public-Tools)
+
+`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacdcc.linux-x86_64.tgz | tar xzf -` (Linux, CPTAC-DCC-Tools)
+
+`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacdcc.linux-x86_64.tgz | tar xzf -` (Python 2/3 for Linux/MacOS, CPTAC-DCC-Tools)
+
+## Update
+
+To update to the latest version at any time, execute the cptacpublic_update.sh or cptacdcc_update.sh script as appropriate from the installation folder, and the latest version will be automatically downloaded and installed. 
+
+## Support
+
+Please submit tickets to the (github issues tracker)[https://github.com/cptac3-cdap/cptac-dcc/issues]. 
+
+
 
