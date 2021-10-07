@@ -2,9 +2,11 @@ Command-line access to the CPTAC public portal.
 
 ## Usage
 
-`cptacpublic [options] [list] [<cptac-folder-or-file>]`
+`cptacpublic [options] [list] [<cptac-folder>]`
 
 `cptacpublic [options] get <cptac-folder-or-file>`
+
+The CPTAC file/folder arguments <cptac-folder> and <cptac-folder-or-file> can use the wildcard "*".
 
 ## Options
 
@@ -67,3 +69,33 @@ Command-line access to the CPTAC public portal.
 -h, --help
 
 > Show this help message and exit
+
+
+## Local Defaults
+
+To set local or user defaults, copy and paste the relevant section
+heading and options from $INSTALL/cptacpublic.ini to any one of the
+following locations $INSTALL/cptacpublic-local.ini,
+$HOME/cptacpublic.ini, $HOME/.cptacpublic.ini, or cptacpublic.ini in
+the current working directory.
+
+Do not just change the configuration file $INSTALL/cptacpublic.ini in
+place, as it will be overwritten by the automatic update script.                
+                                                                                
+## Examples
+
+* List the root folder of the public portal:                                    
+                                                                                
+> `cptacpublic --accept`                                                    
+                                                                                
+* List a folder of the public portal:                                           
+                                                                                
+> `cptacpublic --accept Phase_II_Data`                                          
+                                                 
+* List a folder of the public portal (showing path separators):                 
+                                                                                
+> `cptacpublic --accept Phase_II_Data/CompRef`                                  
+                                                                                
+* Download a folder from the public portal:                                     
+                                                  
+> `cptacpublic --accept get Phase_II_Data/CompRef`                                  
