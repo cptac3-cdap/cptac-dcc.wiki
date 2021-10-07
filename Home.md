@@ -31,4 +31,4 @@ To update to the latest version at any time, execute the `cptacpublic_update.sh`
 
 ## Support
 
-Please submit tickets to the (github issues tracker)[https://github.com/cptac3-cdap/cptac-dcc/issues]. 
+Please submit tickets to the [github issues tracker](https://github.com/cptac3-cdap/cptac-dcc/issues). 
