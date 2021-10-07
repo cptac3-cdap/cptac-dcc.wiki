@@ -2,13 +2,13 @@ The CPTAC DCC Command-Line Tools repository supports command-line-based access t
 
 The repository provides four tools:
 #### cptacpublic
-Browse and download from the CPTAC public portal.
+Browse and download from the CPTAC public portal. (CPTAC-Public-Tools, CPTAC-DCC-Tools)
 #### cptacdcc
-Browse, upload, and download from the CPTAC private portal.
+Browse, upload, and download from the CPTAC private portal.  (CPTAC-DCC-Tools)
 #### cptactransfer
-Browse, upload, and download from the direct-login section of the CPTAC private portal.
+Browse, upload, and download from the direct-login section of the CPTAC private portal.  (CPTAC-DCC-Tools)
 #### cksum
-Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity. 
+Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity.  (CPTAC-Public-Tools, CPTAC-DCC-Tools)
 
 ## Installation
 
