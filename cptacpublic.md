@@ -71,7 +71,7 @@ The CPTAC file/folder arguments <cptac-folder> and <cptac-folder-or-file> can us
 > Show this help message and exit
 
 
-## Local Defaults
+## Defaults
 
 To set local or user defaults, copy and paste the relevant section
 heading and options from $INSTALL/cptacpublic.ini to any one of the
