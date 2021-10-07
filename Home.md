@@ -2,7 +2,7 @@ The CPTAC DCC Command-Line Tools repository supports command-line-based access t
 
 ## Tools
 The repository provides four tools:
-#### cptacpublic
+#### [[cptacpublic]]
 Browse and download from the CPTAC public portal. (CPTAC-Public-Tools, CPTAC-DCC-Tools)
 #### cptacdcc
 Browse, upload, and download from the CPTAC private portal.  (CPTAC-DCC-Tools)
@@ -13,7 +13,7 @@ Compute sha1, md5, and file-size hashes for all files in a folder, used by the D
 
 ## Installation
 
-Download the latest [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The CPTAC-DCC-Tools release contains all four tools, while the CPTAC-Public-Tools release contains just the cptacpublic and cksum tools. The tools are completely self-contained. 
+Download the latest [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The CPTAC-DCC-Tools release contains all four tools, while the CPTAC-Public-Tools release contains just the [[cptacpublic]] and cksum tools. The tools are completely self-contained. 
 
 Alternatively, execute the one of the following commands to get the latest version and automatically extract.
 #### CPTAC-Public-Tools, Linux Binaries
