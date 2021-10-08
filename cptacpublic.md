@@ -84,18 +84,18 @@ place, as it will be overwritten by the automatic update script.
                                                                                 
 ## Examples
 
-* List the root folder of the public portal:                                    
+List the root folder of the public portal:                                    
                                                                                 
 > `cptacpublic --accept`                                                    
                                                                                 
-* List a folder of the public portal:                                           
+List a folder of the public portal:                                           
                                                                                 
 > `cptacpublic --accept Phase_II_Data`                                          
                                                  
-* List a folder of the public portal (showing path separators):                 
+List a folder of the public portal (showing path separators):                 
                                                                                 
 > `cptacpublic --accept Phase_II_Data/CompRef`                                  
                                                                                 
-* Download a folder from the public portal:                                     
+Download a folder from the public portal:                                     
                                                   
 > `cptacpublic --accept get Phase_II_Data/CompRef`                                  
