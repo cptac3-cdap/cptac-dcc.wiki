@@ -17,14 +17,14 @@ The default location and format of the checksum file, relative to the
 directory, is set by the -F/--cksumformat option. The location of the
 checksum file can be overriden using the -f/--cksumfile option.
 
-DCC format checksum files for <dir> are stored in <dir>.cksum and list
+DCC format checksum files for `<dir>` are stored in `<dir>.cksum` and list
 md5 hash, sha1 hash, file-size in bytes, and the file-name as
 tab-separated values.
 
-NIST format checksum files for <dir> are stored in <dir>/md5.txt and
+NIST format checksum files for `<dir>` are stored in `<dir>/md5.txt` and
 list the file-name and md5 hash as space separated values.
 
-VU format checksum files for <dir> are stored in <dir>/md5sums.txt and
+VU format checksum files for `<dir>` are stored in `<dir>/md5sums.txt` and
 list the md5 hash and the file-name as space separaed values.
                                                                                 
 While DCC, NIST, VU format checksum files can all be read, only DCC             
