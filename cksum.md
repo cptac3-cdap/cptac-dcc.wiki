@@ -78,15 +78,15 @@ While DCC, NIST, VU format checksum files can all be read, only DCC format check
   
 ## Examples
 
-* Compute checksums for folder Testing.                                         
+Compute checksums for folder Testing.                                         
                                                                                 
 > cksum Testing                                                               
                                                                                 
-* Check contents of file Testing.cksum.                                         
+Check contents of file Testing.cksum.                                         
                                                                                 
 > more Testing.cksum                                                          
                                                                                 
-* Check file checksums for folder Testing.                                      
+Check file checksums for folder Testing.                                      
                                                                                 
 > cksum Testing      
 
