@@ -8,7 +8,7 @@ Browse and download from the CPTAC public portal. (CPTAC-Public-Tools, CPTAC-DCC
 Browse, upload, and download from the CPTAC private portal.  (CPTAC-DCC-Tools)
 #### cptactransfer
 Browse, upload, and download from the direct-login section of the CPTAC private portal.  (CPTAC-DCC-Tools)
-#### cksum
+#### [[cksum]]
 Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity.  (CPTAC-Public-Tools, CPTAC-DCC-Tools)
 
 ## Installation
