@@ -27,8 +27,7 @@ list the file-name and md5 hash as space separated values.
 VU format checksum files for `<dir>` are stored in `<dir>/md5sums.txt` and
 list the md5 hash and the file-name as space separaed values.
                                                                                 
-While DCC, NIST, VU format checksum files can all be read, only DCC             
-format checksum files can be written by the cksum program. 
+While DCC, NIST, VU format checksum files can all be read, only DCC format checksum files can be written by the cksum program. 
 
 ## Options
 
