@@ -10,7 +10,7 @@ Command-line access to the CPTAC private data portal.
 
 `cptacdcc [options] mkdir <cptac-dcc-folder>`
 
-The CPTAC file/folder arguments <cptac-dcc-folder> and <cptac-dcc-folder-or-file> can use the wildcard "*".
+The CPTAC file/folder arguments `<cptac-dcc-folder>` and `<cptac-dcc-folder-or-file>` can use the wildcard "*".
 
 ## Options
 
