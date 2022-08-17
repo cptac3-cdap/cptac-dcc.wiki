@@ -91,9 +91,11 @@ the current working directory.
 Frequent users will probably want to set the User and Password
 defaults as follows in one of the above locations.
 
+```
 [Portal]
 User = XXXXX
 Password = YYYYY
+```
 
 Do not just change the configuration file $INSTALL/cptacdcc.ini in
 place, as it will be overwritten by the automatic update script.                
