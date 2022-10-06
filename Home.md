@@ -21,7 +21,7 @@ Alternatively, execute the one of the following commands to get the latest versi
 
 ## Update
 
-To update to the latest version at any time, execute the `update.sh` or `update.sh` script as appropriate from the installation directory, and the latest version will be automatically downloaded and installed. 
+To update to the latest version at any time, execute the `update.sh` script as appropriate from the installation directory, and the latest version will be automatically downloaded and installed. 
 
 ## Support
 
