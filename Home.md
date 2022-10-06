@@ -17,7 +17,7 @@ Alternatively, execute the one of the following commands to get the latest versi
 #### CPTAC-DCC-Tools, Linux Binaries
 `wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacdcc.linux-x86_64.tgz | tar xzf -`
 #### CPTAC-DCC-Tools, Python 2/3 for MacOS, Linux
-`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacdcc.linux-x86_64.tgz | tar xzf -`
+`wget -O - -q http://cptac-cdap.georgetown.edu.s3-website-us-east-1.amazonaws.com/cptacdcc.src.tgz | tar xzf -`
 
 ## Update
 
