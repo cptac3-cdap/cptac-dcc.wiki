@@ -10,8 +10,8 @@ import sys
 sys.path.append('path-to-cptacdcc-install')
 from cptacdcc import CPTACDCC
 ```
-The `CPTACDCC` takes keyword parameters analogous to the command-line arguments for `cptacdcc`. 
-Methods for `list`, `get`, and `put` which mimic the command-line arguments are also provided. 
+The `CPTACDCC` class takes keyword parameters analogous to the command-line arguments for `cptacdcc`. 
+Methods for `list`, `get`, and `put` which mimic the command-line usage are also provided. 
 
 ## Example
 
