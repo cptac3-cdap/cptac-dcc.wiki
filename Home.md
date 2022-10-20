@@ -10,7 +10,7 @@ Browse, upload, and download from the CPTAC private portal.
 Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity. 
 
 ## Python Module
-The cptacdcc python source can also be used as a module. See the [[Python Module]] documentation. 
+The `cptacdcc` python source can also be used as a module. See the [[Python Module]] documentation. 
 
 ## Installation
 
