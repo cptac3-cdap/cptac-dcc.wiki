@@ -5,9 +5,12 @@ Support for the old CPTAC public portal and transfer server is still in the code
 ## Tools
 The repository provides two tools:
 #### [[cptacdcc]]
-Browse, upload, and download from the CPTAC private portal. 
+Browse, upload, and download from the CPTAC private portal.
 #### [[cksum]]
 Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity. 
+
+## Python Modules
+The cptacdcc python source can also be used directly as a module for Python 2 and Python 3. See the [[cptacportal]] Python Module documentation. 
 
 ## Installation
 
