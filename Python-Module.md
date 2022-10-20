@@ -13,7 +13,7 @@ from cptacdcc import CPTACDCC
 The `CPTACDCC` takes keyword parameters analogous to the command-line arguments for `cptacdcc`. 
 Methods for `list`, `get`, and `put` which mimic the command-line arguments are also provided. 
 
-== Example ==
+## Example
 
 The following example extracts the listing from the CPTAC private portal for the directory `/PGDAC` and prints them, then gets all of the PDF files from that directory. 
 ```
