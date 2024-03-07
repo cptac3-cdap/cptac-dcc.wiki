@@ -12,13 +12,6 @@ to remove original spectral data.
 
 ## Options
 
-Options:
-  -h, --help         show this help message and exit
-  -r RAW, --raw=RAW  RAW file extension of files to package. Default: wiff.
-  -R, --remove       Remove zipped raw files. Default: False.
-  -v, --verbose      Verbose output, repeat for more verbosity. Default:
-                     Quiet.
-
 -r RAW, --raw=RAW
 
 > RAW file extension of files to package. Default: wiff.
