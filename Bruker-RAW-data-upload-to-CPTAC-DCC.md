@@ -24,7 +24,7 @@ Change your working directory to the folder containing the `S1, S2, ...` folders
     Creating zip file: packaged\S2\S2_F2.d.zip
     Computing checksums for packaged\S1
     Computing checksums for packaged\S2
-    C:\Users\Operator\Data>cptacdcc put -f packaged/* PGDAC/STUDYDIR/RAW
+    C:\Users\Operator\Data>cptacdcc put -f packaged\* PGDAC/STUDYDIR/RAW
     C:\Users\Operator\Data>rmdir /s /q packaged
 
 
