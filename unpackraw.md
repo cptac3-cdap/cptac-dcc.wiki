@@ -41,4 +41,5 @@ files.
 
 Unpack packaged Brucker *.d.zip ZIP files, show names of unpacked ZIP files on standard out. Do not remove .d.zip ZIP files.
 
+> unpackraw -r d -v                                                                     
 > ls -lR \*.d     
