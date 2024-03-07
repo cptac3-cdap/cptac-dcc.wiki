@@ -2,7 +2,7 @@ Packages up multi-file or directory based spectral data into a single, self-cont
 
 ## Usage
 
-`Usage: packageraw [options] [directory1] [directory2] ...`
+`packageraw [options] [directory1] [directory2] ...`
 
 Packages up multi-file or directory based spectral data into a single,
 self-contained ZIP file. Specify the raw file extension (without the dot)
@@ -41,11 +41,11 @@ to remove original spectral data.
 Package WIFF files, extension *.wiff, with corresponding .wiff.scan
 files in the current directory, and remove the .wiff and .wiff.scan files.
 
-> packageraw -r wiff -R
+> packageraw -r wiff -R                                                    
 > ls *.wiff.zip
 
 Package Brucker *.d directories, show names of created ZIP files on
 standard out. Do not remove .d directories.                                                                                  
                                                                                                                              
-> packageraw -r d -v                                                                                                       
+> packageraw -r d -v                                                   
 > ls *.d.zip
