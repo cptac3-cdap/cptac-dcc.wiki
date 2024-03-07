@@ -14,7 +14,7 @@ The `cptacdcc` python source can also be used as a module. See the [[Python Modu
 
 ## Installation
 
-Download the latest CPTAC-DCC-Tools [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The tools are completely self-contained. 
+Download the latest CPTAC-DCC-Tools [release](https://github.com/cptac3-cdap/cptac-dcc/releases) and extract. The tools are completely self-contained. For Windows, an automated installer and a self-contained zipfile are provided. 
 
 Alternatively, execute the one of the following commands to get the latest version and automatically extract.
 #### CPTAC-DCC-Tools, Linux Binaries
