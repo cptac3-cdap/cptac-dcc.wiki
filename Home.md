@@ -8,6 +8,10 @@ The repository provides two tools:
 Browse, upload, and download from the CPTAC private portal.
 #### [[cksum]]
 Compute sha1, md5, and file-size hashes for all files in a folder, used by the DCC to verify file-integrity. 
+#### [[packageraw]]
+Packages up multi-file or directory based spectral data into a single, self-contained ZIP file. 
+#### [[unpackraw]]
+Unpackages multi-file or directory based spectral data from a single, self-contained ZIP file made by [[packageraw]].
 
 ## Python Module
 The `cptacdcc` python source can also be used as a module. See the [[Python Module]] documentation. 
