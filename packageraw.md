@@ -7,8 +7,6 @@ Packages up multi-file or directory based spectral data into a single, self-cont
 Packages up multi-file or directory based spectral data into a single,
 self-contained ZIP file. Specify the raw file extension (without the dot)
 to package up all spectral data in the current directory or the supplied directories, recursively. 
-Use option -R
-to remove original spectral data.
 
 ## Options
 
@@ -28,24 +26,20 @@ to remove original spectral data.
 
 > Verbose output, repeat for more verbosity. Default: Quiet.
 
---version
-
-> Show program's version number and exit
-
 -h, --help
 
 > Show this help message and exit
 
 ## Examples
 
-Package WIFF files, extension *.wiff, with corresponding .wiff.scan
-files in the current directory, and remove the .wiff and .wiff.scan files.
+Package WIFF files, extension \*.wiff, with corresponding \*.wiff.scan
+files in the current directory, and remove the \*.wiff and \*.wiff.scan files.
 
 > packageraw -r wiff -R                                                    
-> ls *.wiff.zip
+> ls \*.wiff.zip
 
-Package Brucker *.d directories, show names of created ZIP files on
-standard out. Do not remove .d directories.                                                                                  
+Package Brucker \*.d directories, show names of created ZIP files on
+standard out. Do not remove \*.d directories.                                                                                  
                                                                                                                              
 > packageraw -r d -v                                                   
-> ls *.d.zip
+> ls \*.d.zip
