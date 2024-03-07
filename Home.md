@@ -24,7 +24,7 @@ Alternatively, execute the one of the following commands to get the latest versi
 
 ## Update
 
-To update to the latest version at any time, execute the `update.sh` script as appropriate from the installation directory, and the latest version will be automatically downloaded and installed. 
+To update to the latest version at any time, execute the `update.sh` script as appropriate from the installation directory, and the latest version will be automatically downloaded and installed. If you installed CPTAC-DCC-Tools using the Windows automatic installer, you should use the new version's installer to update the tools.
 
 ## Support
 
