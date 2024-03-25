@@ -1,4 +1,4 @@
-A batch script `bruker.bat` is available for packaging and computing checksums for Bruker .d RAW data folders on Windows. Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
+A batch script `pack_bruker.bat` is available for packaging and computing checksums for Bruker .d RAW data folders on Windows. Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
 
 The script presumes the following folder structure.
 
@@ -13,19 +13,22 @@ The script presumes the following folder structure.
       S2_F2.d/
         ...
 
-Use the "CPTAC-DCC Tools Command Line" app installed by the automatic Windows installer - this puts the tools on your path.
+Use the "CPTAC-DCC Tools Command Line" app (find on the Start menu) installed by the automatic Windows installer (*.win.exe) - this app puts the tools on your path - or just use the full path to the installation directory as needed. 
 
 Change your working directory to the folder containing the `S1, S2, ...` folders above. 
 
-    C:\Users\Operator\Data>bruker
+    C:\Users\Operator\Data>pack_bruker
+    > rmdir /s /q packaged
+    > packageraw -r d -d packaged -v
     Creating zip file: packaged\S1\S1_F1.d.zip
     Creating zip file: packaged\S1\S1_F2.d.zip
     Creating zip file: packaged\S2\S2_F1.d.zip
     Creating zip file: packaged\S2\S2_F2.d.zip
+    > cksum packaged\*
     Computing checksums for packaged\S1
     Computing checksums for packaged\S2
     C:\Users\Operator\Data>cptacdcc put -f packaged\* PGDAC/STUDYDIR/RAW
-    C:\Users\Operator\Data>rmdir /s /q packaged
 
+A similar tools for unpacking packaged Bruker data is also provided: `unpack_bruker.bat`, which checks the checksum files before unzipping to .d directories (and removing the .d.zip files). 
 
 
