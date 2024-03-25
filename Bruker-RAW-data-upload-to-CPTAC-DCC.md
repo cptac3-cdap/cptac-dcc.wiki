@@ -1,4 +1,4 @@
-A batch script [`pack_bruker.bat`](../../blob/main/cptacdcc.data/pack_bruker.bat) is available for packaging and computing checksums for Bruker .d RAW data folders on Windows (a corresponding shell-script [`pack_bruker.sh`](../../blob/main/cptacdcc.data/pack_bruker.sh) for Linux is also provided). Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
+A batch script [`pack_bruker.bat`](../blob/main/cptacdcc.data/pack_bruker.bat) is available for packaging and computing checksums for Bruker .d RAW data folders on Windows (a corresponding shell-script [`pack_bruker.sh`](../blob/main/cptacdcc.data/pack_bruker.sh) for Linux is also provided). Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
 
 The script presumes the following folder structure.
 
@@ -29,6 +29,6 @@ Change your working directory to the folder containing the `S1, S2, ...` folders
     Computing checksums for packaged\S2
     C:\Users\Operator\Data>cptacdcc put -f packaged\* PGDAC/STUDYDIR/RAW
 
-A similar tools for unpacking packaged Bruker data is also provided: [`unpack_bruker.bat`](../../blob/main/cptacdcc.data/unpack_bruker.bat), which checks the checksum files before unzipping to .d directories (and removing the .d.zip files). Note that [`unpack_bruker.sh`](../../blob/main/cptacdcc.data/unpack_bruker.sh) is also provided. 
+A similar tools for unpacking packaged Bruker data is also provided: [`unpack_bruker.bat`](../blob/main/cptacdcc.data/unpack_bruker.bat), which checks the checksum files before unzipping to .d directories (and removing the .d.zip files). Note that [`unpack_bruker.sh`](../blob/main/cptacdcc.data/unpack_bruker.sh) is also provided. 
 
 
