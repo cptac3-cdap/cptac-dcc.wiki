@@ -1,4 +1,4 @@
-A batch script [`pack_bruker.bat`](../blob/main/cptacdcc.data/pack_bruker.bat) is available for packaging and computing checksums for Bruker .d RAW data folders on Windows (a corresponding shell-script [`pack_bruker.sh`](../blob/main/cptacdcc.data/pack_bruker.sh) for Linux is also provided). Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
+A batch script [`pack_bruker.bat`](../blob/main/cptacdcc.data/pack_bruker.bat) is available for packaging and computing checksums for Bruker .d RAW data folders on Windows (a corresponding shell-script [`pack_bruker.sh`](../blob/main/cptacdcc.data/pack_bruker.sh) for Linux is also provided). Checksum files are also computed for each .d RAW data folder and packaged in the zip file for verification of end-to-end file-integrity. Note that this script will leave the original data unmodified at the expense of creating packaged copies of the RAW data for upload to the DCC in the folder `packaged`.
 
 The script presumes the following folder structure.
 
