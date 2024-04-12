@@ -19,6 +19,11 @@ Change your working directory to the folder containing the `S1, S2, ...` folders
 
     C:\Users\Operator\Data>pack_bruker
     > rmdir /s /q packaged
+    > cksum --force */*.d
+    Computing checksums for S1/S1_F1.d
+    Computing checksums for S1/S1_F2.d
+    Computing checksums for S2/S2_F1.d
+    Computing checksums for S2/S2_F2.d
     > packageraw -r d -d packaged -v
     Creating zip file: packaged\S1\S1_F1.d.zip
     Creating zip file: packaged\S1\S1_F2.d.zip
